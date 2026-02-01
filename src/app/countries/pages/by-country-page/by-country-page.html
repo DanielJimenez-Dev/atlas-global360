@@ -1,0 +1,16 @@
+<h2 class="neon-text">Búsqueda por País</h2>
+<hr class="separator">
+
+<div class="row">
+    <div class="col">
+        <shared-search-box placeholder="Escribe el nombre de un país..." (onValue)="searchByCountry($event)">
+        </shared-search-box>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col">
+        <hr>
+        <countries-table [countries]="countries"></countries-table>
+    </div>
+</div>

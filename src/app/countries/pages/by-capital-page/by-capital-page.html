@@ -1,0 +1,20 @@
+<h2 class="neon-text">Búsqueda por Capital</h2>
+<hr class="separator">
+
+<div class="row">
+    <div class="col">
+        <shared-search-box placeholder="Buscar por capital..." (onValue)="searchByCapital($event)">
+        </shared-search-box>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col">
+        <hr>
+
+        <shared-loading-spinner *ngIf="isLoading"></shared-loading-spinner>
+
+        <countries-table *ngIf="!isLoading" [countries]="countries">
+        </countries-table>
+    </div>
+</div>

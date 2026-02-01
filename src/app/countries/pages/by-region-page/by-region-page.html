@@ -1,0 +1,18 @@
+<h2 class="neon-text">Búsqueda por Región</h2>
+<hr class="separator">
+
+<div class="row">
+    <div class="col text-center">
+        <button *ngFor="let region of regions" class="btn-region" [class.active]="region === selectedRegion"
+            (click)="searchByRegion(region)">
+            {{ region }}
+        </button>
+    </div>
+</div>
+
+<div class="row">
+    <div class="col">
+        <hr>
+        <countries-table [countries]="countries"></countries-table>
+    </div>
+</div>

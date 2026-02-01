@@ -1,0 +1,67 @@
+/* Reset y Colores Base Atlas Global 360° */
+:root {
+    --bg-metalic: #06110a;
+    --neon-green: #39FF14;
+    /* Verde Neón 2026 */
+    --neon-blue: #00f2ff;
+}
+
+body {
+    background: radial-gradient(circle at top right, #0d2b1a 0%, var(--bg-metalic) 100%) !important;
+    color: white !important;
+    min-height: 100vh;
+}
+
+/* Botones de navegación con el nuevo verde */
+.btn-2026,
+.btn-region {
+    background: rgba(57, 255, 20, 0.05) !important;
+    border: 1px solid var(--neon-green) !important;
+    color: var(--neon-green) !important;
+    box-shadow: inset 0 0 5px rgba(57, 255, 20, 0.2);
+
+    &:hover,
+    &.active {
+        background: var(--neon-green) !important;
+        color: #000 !important;
+        box-shadow: 0 0 20px var(--neon-green) !important;
+    }
+}
+
+/* Tablas con bordes neón */
+.cyber-table {
+    border: 1px solid var(--neon-green);
+
+    th {
+        color: var(--neon-blue);
+        border-bottom: 2px solid var(--neon-green);
+    }
+}
+
+.grid-stats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.stat-box {
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(57, 255, 20, 0.2);
+    padding: 15px;
+    border-radius: 4px;
+    display: flex;
+    flex-column: column;
+
+    .label {
+        font-size: 0.7rem;
+        color: var(--neon-blue);
+        display: block;
+        margin-bottom: 5px;
+    }
+
+    .value {
+        font-size: 1.2rem;
+        font-weight: bold;
+        color: white;
+    }
+}

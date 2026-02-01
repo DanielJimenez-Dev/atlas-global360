@@ -1,0 +1,58 @@
+<div *ngIf="!country" class="d-flex justify-content-center p-5">
+    <div class="loader-neon">TRANSMITIENDO DATOS...</div>
+</div>
+
+<div *ngIf="country" class="animate__animated animate__fadeIn">
+    <div class="row mb-4">
+        <div class="col-12 border-start border-4 border-success ps-3">
+            <h1 class="text-uppercase fw-bold" style="color: var(--neon-green); letter-spacing: 5px;">
+                {{ country.name.common }}
+            </h1>
+            <span class="text-muted">DATOS OBTENIDOS DEL SATÉLITE</span>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card bg-transparent border-success shadow-lg">
+                <img [src]="country.flags.svg" [alt]="country.name.common" class="card-img-top p-2">
+                <div class="card-body text-center border-top border-success">
+                    <h5 class="text-info m-0">{{ country.cca3 }}</h5>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-8">
+            <div class="grid-stats">
+                <div class="stat-box">
+                    <span class="label">POBLACIÓN</span>
+                    <span class="value">{{ country.population | number }}</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">CAPITAL</span>
+                    <span class="value">{{ country.capital?.[0] || 'N/A' }}</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">REGIÓN</span>
+                    <span class="value">{{ country.region }}</span>
+                </div>
+                <div class="stat-box">
+                    <span class="label">SUB-REGIÓN</span>
+                    <span class="value">{{ country.subregion }}</span>
+                </div>
+            </div>
+
+            <div class="mt-4 p-3 border border-secondary rounded">
+                <h6 class="text-muted small">TRADUCCIONES OFICIALES</h6>
+                <div class="d-flex gap-2 flex-wrap">
+                    <span class="badge bg-dark border border-success">ESP: {{ country.translations?.spa?.common
+                        }}</span>
+                    <span class="badge bg-dark border border-success">FRA: {{ country.translations?.fra?.common
+                        }}</span>
+                    <span class="badge bg-dark border border-success">JPN: {{ country.translations?.jpn?.common
+                        }}</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

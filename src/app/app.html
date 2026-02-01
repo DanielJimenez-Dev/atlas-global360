@@ -1,0 +1,36 @@
+<div class="d-flex flex-column" style="min-height: 100vh;">
+  <header class="d-flex align-items-center p-3 border-bottom border-success"
+    style="background: rgba(0,0,0,0.5); backdrop-filter: blur(10px);">
+
+    <div class="d-flex align-items-center w-100">
+
+      <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?q=80&w=2000&auto=format&fit=crop"
+        alt="Atlas Logo" style="width: 245px; filter: drop-shadow(0 0 8px var(--neon-green));">
+
+      <div class="me-4">
+        <h1 class="m-0" style="color: var(--neon-green); font-size: 2.0rem; font-weight: bold;">
+          ATLAS GLOBAL 360°
+
+        </h1>
+
+        <h2 class="text-muted"> By Daniel Alberto Jimenez Valderrama
+        </h2>
+
+      </div>
+
+      <nav class="d-flex gap-2">
+
+        <button routerLink="/countries/by-capital" routerLinkActive="active" class="btn-2026">CAPITAL</button>
+
+        <button routerLink="/countries/by-country" routerLinkActive="active" class="btn-2026">PAÍS</button>
+
+        <button routerLink="/countries/by-region" routerLinkActive="active" class="btn-2026">REGIÓN</button>
+
+      </nav>
+    </div>
+  </header>
+
+  <main class="p-4 flex-grow-1">
+    <router-outlet></router-outlet>
+  </main>
+</div>

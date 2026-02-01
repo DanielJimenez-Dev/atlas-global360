@@ -1,0 +1,34 @@
+<div class="table-container">
+    <table class="cyber-table">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Bandera</th>
+                <th>Nombre</th>
+                <th>Capital</th>
+                <th>Población</th>
+                <th>Acción</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let country of countries; let i = index">
+                <td>{{ i + 1 }}</td>
+                <td>
+                    <img [src]="country.flags.svg" [alt]="country.name.common" class="flag-img">
+                </td>
+                <td class="country-name">{{ country.name.common }}</td>
+                <td>{{ country.capital }}</td>
+                <td>{{ country.population | number }}</td>
+                <td>
+                    <a [routerLink]="['/countries/by', country.cca3]" class="btn-detail-2026">
+                        VER MÁS
+                    </a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<div *ngIf="countries.length === 0" class="no-data-alert">
+    <span class="blink">⚠️</span> ESPERANDO TRANSMISIÓN DE DATOS... INGRESA UNA BÚSQUEDA.
+</div>

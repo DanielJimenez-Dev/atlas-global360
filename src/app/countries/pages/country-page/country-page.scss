@@ -1,0 +1,24 @@
+.cyber-flag {
+    border: 2px solid #00f2ff;
+    box-shadow: 0 0 20px rgba(0, 242, 255, 0.2);
+    width: 100%;
+}
+
+.sub-title {
+    color: #00f2ff;
+    font-family: 'Courier New', Courier, monospace;
+    text-transform: uppercase;
+    font-size: 1rem;
+    margin-top: 1rem;
+}
+
+.list-group-item {
+    background: rgba(255, 255, 255, 0.02);
+    color: #ccc;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    margin-bottom: 5px;
+
+    strong {
+        color: #fff;
+    }
+}

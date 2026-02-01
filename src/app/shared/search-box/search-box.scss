@@ -1,0 +1,39 @@
+.search-container {
+    position: relative;
+    width: 100%;
+    margin-bottom: 2rem;
+
+    .cyber-input {
+        width: 100%;
+        background: rgba(255, 255, 255, 0.05);
+        border: 1px solid rgba(0, 242, 255, 0.2);
+        padding: 12px 20px;
+        border-radius: 8px;
+        color: white;
+        font-family: 'Segoe UI', sans-serif;
+        outline: none;
+        transition: all 0.3s ease;
+
+        &:focus {
+            border-color: #00f2ff;
+            background: rgba(0, 242, 255, 0.05);
+            box-shadow: 0 0 15px rgba(0, 242, 255, 0.2);
+        }
+    }
+
+    .input-glow {
+        position: absolute;
+        bottom: 0;
+        left: 50%;
+        transform: translateX(-50%);
+        width: 0;
+        height: 1px;
+        background: #00f2ff;
+        box-shadow: 0 0 10px #00f2ff;
+        transition: width 0.4s ease;
+    }
+
+    .cyber-input:focus+.input-glow {
+        width: 100%;
+    }
+}
